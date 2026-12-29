@@ -1,0 +1,23 @@
+{
+  "name": "hermes",
+  "displayName": "Hermes",
+  "description": "Que el programador siempre tenga criterio de lo que se hace.",
+  "version": "0.1.0",
+  "publisher": "hermes-local",
+  "private": true,
+  "engines": { "vscode": "^1.94.0" },
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "commands": [
+      { "command": "hermes.abrir", "title": "Hermes: abrir" },
+      { "command": "hermes.reiniciar", "title": "Hermes: empezar otra tarea" }
+    ],
+    "configuration": {
+      "title": "Hermes",
+      "properties": {
+        "hermes.abrirAlEmpezar": { "type": "boolean", "default": false, "description": "Abre la pestaña de Hermes al abrir la carpeta." }
+      }
+    }
+  }
+}

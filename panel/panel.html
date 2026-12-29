@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="{{csp}}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="{{estilos}}">
+<title>Hermes</title>
+</head>
+<body>
+<header>
+  <b id="marca">hermes</b>
+  <button id="chat" class="principal">abrir el chat</button>
+  <button id="reiniciar">empezar otra tarea</button>
+</header>
+<main>
+  <section id="barras" aria-label="Cómo viene la tarea"></section>
+  <details class="cuadro" open>
+    <summary><span><b>Objetivo de la tarea</b><small id="resumen-objetivo"></small></span></summary>
+    <div class="cuerpo" id="objetivo"></div>
+  </details>
+  <details class="cuadro" open>
+    <summary><span><b>Por qué se movieron las barras</b><small id="resumen-historia"></small></span></summary>
+    <ol class="cuerpo" id="historia"></ol>
+  </details>
+</main>
+<script nonce="{{pase}}" src="{{programa}}"></script>
+</body>
+</html>
