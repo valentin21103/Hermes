@@ -2,7 +2,7 @@
 
 Una pestaña de VS Code que se llena sola mientras hablas con Claude Code. Sirve para que el programador tenga siempre criterio propio sobre lo que se hace, en lugar de aceptar todo sin mirar.
 
-Es una primera versión, para probar la idea.
+Es una primera versión, para probar la idea. La charla de la que salió está en [conversacion.md](conversacion.md).
 
 ## Qué muestra
 
